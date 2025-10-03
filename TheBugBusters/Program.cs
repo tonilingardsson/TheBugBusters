@@ -30,20 +30,25 @@ namespace TheBugBusters
 
             // ===== Case 2 =====
             // Uncomment this block to run bug fix for case 2
-//             for(int i=1; i<101; i++)
-// {
-//     Console.WriteLine(i);
-// }
-//         }
-//     }
-// ===== Case 3 =====
+            // for(int i=1; i<101; i++)
+            // {
+            // Console.WriteLine(i);
+            // }
+            // }
+            // }
+            
+            // ===== Case 3 =====
             // Uncomment this block to run bug fix for case 3
-    for (int i = 1; i <= 5; i)
-{
-    for (int j = 1; j <= i; j)
-    {
-        Console.Write(j + " ");
+            // The outer loop was missing the incremental value on i
+            for (int i = 1; i <= 5; i++)
+            {
+                // the inner loop was missing the incremental value on j as well
+                for (int j = 1; j <= i; j++)
+                {
+                    Console.Write(j + " ");
+                    }
+                    Console.WriteLine();
+                    }
+                    }
     }
-    Console.WriteLine();
-}
 }
