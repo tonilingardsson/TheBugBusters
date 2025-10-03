@@ -86,11 +86,17 @@ namespace TheBugBusters
             //         Console.WriteLine("Other");
             //         break;
             // }
+
             // ===== Case 6 =====
             // Uncomment this block to run bug fix for case 6
+            // This one may be tricky... 
             int i = 10;
 
-            if(i = 5)
+            // The code block will only run if i = 5. The line above is set to 10
+            // And the if codition must contain double =, 
+            // if it is only one = tries to conver an int into a boolean. It displays: error CS0029
+            i = 5;
+            if(i == 5)
             {
                 Console.WriteLine("i är 5");
             }
