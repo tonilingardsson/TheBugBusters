@@ -57,7 +57,8 @@ namespace TheBugBusters
             {
                 for (int j = 1; j <= i; j++)
                 {
-                    Console.Write();
+                    // If you don't add any argument to the Write method you get nothing :)
+                    Console.Write("@");
                 }
 
                 Console.WriteLine();
