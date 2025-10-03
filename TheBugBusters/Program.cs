@@ -67,24 +67,32 @@ namespace TheBugBusters
 
             // ===== Case 5 =====
             // Uncomment this block to run bug fix for case 5
-            int i = 1;
+            // int i = 1;
 
-            switch (i)
+            // switch (i)
+            // {
+            //     // If you leave case 1 without code block it will
+            //     // add it to the following case with a code block inside.
+            //     // In this case, case 1 and case 2 will print "Two".
+            //     // Adding the same code in case 2 inside case 1 and changing the input
+            //     // to "One" will return "One" when i = 1
+            //     case 1:
+            //         Console.WriteLine("One");
+            //         break;
+            //     case 2:
+            //         Console.WriteLine("Two");
+            //         break;
+            //     default:
+            //         Console.WriteLine("Other");
+            //         break;
+            // }
+            // ===== Case 6 =====
+            // Uncomment this block to run bug fix for case 6
+            int i = 10;
+
+            if(i = 5)
             {
-                // If you leave case 1 without code block it will
-                // add it to the following case with a code block inside.
-                // In this case, case 1 and case 2 will print "Two".
-                // Adding the same code in case 2 inside case 1 and changing the input
-                // to "One" will return "One" when i = 1
-                case 1:
-                    Console.WriteLine("One");
-                    break;
-                case 2:
-                    Console.WriteLine("Two");
-                    break;
-                default:
-                    Console.WriteLine("Other");
-                    break;
+                Console.WriteLine("i är 5");
             }
     }
 }
