@@ -1,0 +1,6 @@
+.sln
+TheBugBusters.*
+project.assets.*
+project.nuget.*
+.NETCoreApp,Version=v8.0.AssemblyAttributes.cs
+
