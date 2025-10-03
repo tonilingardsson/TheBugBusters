@@ -50,20 +50,34 @@ namespace TheBugBusters
             //         Console.WriteLine();
             //         }
 
-                    // ===== Case 4 =====
+            // ===== Case 4 =====
             // Uncomment this block to run bug fix for case 4
-            int i = 1;
-            while (i <= 5)
-            {
-                for (int j = 1; j <= i; j++)
-                {
-                    // If you don't add any argument to the Write method you get nothing :)
-                    Console.Write("@");
-                }
+            // int i = 1;
+            // while (i <= 5)
+            // {
+            //     for (int j = 1; j <= i; j++)
+            //     {
+            //         // If you don't add any argument to the Write method you get nothing :)
+            //         Console.Write("@");
+            //     }
 
-                Console.WriteLine();
-                i++;
-                }
-        }
+            //     Console.WriteLine();
+            //     i++;
+            //     }
+
+            // ===== Case 5 =====
+            // Uncomment this block to run bug fix for case 5
+            int i = 1;
+
+            switch (i)
+            {
+                case 1:
+                case 2:
+                    Console.WriteLine("Two");
+                    break;
+                default:
+                    Console.WriteLine("Other");
+                    break;
+            }
     }
 }
