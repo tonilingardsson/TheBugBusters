@@ -71,7 +71,14 @@ namespace TheBugBusters
 
             switch (i)
             {
+                // If you leave case 1 without code block it will
+                // add it to the following case with a code block inside.
+                // In this case, case 1 and case 2 will print "Two".
+                // Adding the same code in case 2 inside case 1 and changing the input
+                // to "One" will return "One" when i = 1
                 case 1:
+                    Console.WriteLine("One");
+                    break;
                 case 2:
                     Console.WriteLine("Two");
                     break;
