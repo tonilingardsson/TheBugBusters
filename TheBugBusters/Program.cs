@@ -30,7 +30,7 @@ namespace TheBugBusters
 
             // ===== Case 2 =====
             // Uncomment this block to run bug fix for case 2
-            for(int i=1; i<100; i++)
+            for(int i=1; i<101; i++)
 {
     Console.WriteLine(i);
 }
